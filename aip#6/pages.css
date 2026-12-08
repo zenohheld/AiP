@@ -1,0 +1,240 @@
+#elem1 {
+	position: relative;
+    top: 80px;
+    left: 40px;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 20px;
+    background-color: #FF8888;
+}
+#elem2 {
+	position: relative;
+    top: 40px;
+    left: 80px;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 20px;
+    background-color: #7E89EB;
+}
+#elem3 {
+	position: relative;
+    left: 160px;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 20px;
+    background-color: #4DEE99;
+}
+.one{
+    position: relative;
+    width: 500px;
+    height: 400px;
+    margin: 0 auto;
+    border: 1px solid green;
+    margin-bottom: 25px;
+}
+.box{
+    border: 1px solid red;
+    position: absolute;
+    left: 100px;
+    top: 100px;
+    width: 100px;
+    height: 100px;
+}
+.one1{
+    position: relative;
+    width: 500px;
+    height: 400px;
+    margin: 0 auto;
+    background-color: #4DEE99;
+    margin-bottom: 25px;
+}
+.box1{
+    background-color: #fff;
+    position: absolute;
+    right: 50px;
+    bottom: 50px;
+    width: 100px;
+    height: 100px;
+}
+.boxx1{
+    background-color: #fff;
+    position: absolute;
+    left: 50px;
+    top: 50px;
+    width: 100px;
+    height: 100px;
+}
+.one2{
+    position: relative;
+    width: 200px;
+    height: 430px;
+    margin: 0 auto;
+    border: 1px solid black;
+    margin-bottom: 25px;
+}
+.box2{
+    border: 1px solid black;
+    background-color: red;
+    position: absolute;
+    left: 50px;
+    top: 50px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.boxx2{
+    background-color: yellow;
+    border: 1px solid black;
+    position: absolute;
+    left: 50px;
+    top: 160px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.booxx{
+    border: 1px solid black;
+    background-color: green;
+    position: absolute;
+    left: 50px;
+    top: 270px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.one3{
+    position: relative;
+    width: 500px;
+    height: 500px;
+    margin: 0 auto;
+    background-color: #4DEE99;
+    border-radius: 250px;
+}
+.box3{
+    background-color: #fff;
+    position: absolute;
+    right: 100px;
+    top: 70px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.boxx3{
+    background-color: #fff;
+    position: absolute;
+    left: 100px;
+    top: 70px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.booxx1{
+    background-color: #fff;
+    position: absolute;
+    left: 215px;
+    top: 200px;
+    width: 70px;
+    height: 70px;
+}
+.two{
+    background-color: #fff;
+    position: absolute;
+    left: 150px;
+    top: 350px;
+    width: 200px;
+    height: 20px;
+}
+
+.one4{
+    position: relative;
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    background-color: #C4CD14;
+    border-radius: 200px;
+}
+.box4{
+    background-color: #fff;
+    position: absolute;
+    right: 80px;
+    top: 70px;
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    z-index: 3;
+}
+.boxx4{
+    background-color: #fff;
+    position: absolute;
+    left: 80px;
+    top: 70px;
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    z-index: 3;
+}
+.booxx2{
+    background-color: #fff;
+    position: absolute;
+    left: 165px;
+    top: 200px;
+    width: 70px;
+    height: 70px;
+    z-index: 3;
+    border-radius: 35px;
+}
+
+.two1{
+    background-color: #fff;
+    position: absolute;
+    left: 100px;
+    top: 155px;
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    z-index: 1;
+}
+
+.two2{
+    background-color: #C4CD14;
+    position: absolute;
+    left: 50px;
+    top: 30px;
+    width: 300px;
+    height: 300px;
+    border-radius: 150px;
+    z-index: 2;
+}
+.one5{
+    position: relative;
+    width: 400px;
+    padding: 20px;
+    margin: 0 auto;
+    border: 1px solid green;
+    text-align: justify;
+}
+.box5{
+    position: fixed;
+    left: 200px;
+    top: 10px;
+    width: 30px;
+    height: 30px;
+    border: 1px solid red;
+}
+.boxx5{
+    position: fixed;
+    right: 200px;
+    top: 10px;
+    width: 30px;
+    height: 30px;
+    border: 1px solid red;
+}
+
+p{
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}

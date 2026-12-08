@@ -1,0 +1,159 @@
+.bodycolor{
+    width: 250px;
+    height: 250px;
+    background-color: blueviolet;
+    color: white;
+    text-align: center;
+}
+
+.border{
+    margin-top: 25px;
+    width: 300px;
+    height: 100px;
+    border-width: 4px;
+    border-style: solid;
+    border-color: blue;
+}
+
+
+
+.border-dottern {
+    margin-top: 25px;
+	border-width: 5px;
+	border-style: dotted;
+	border-color: red;
+	width: 300px;
+	height: 100px;
+}
+
+
+.border-tire {
+    margin-top: 25px;
+	border-width: 5px;
+	border-style: dashed;
+	border-color: orange;
+	width: 300px;
+	height: 100px;
+}
+
+.border-double {
+    margin-top: 25px;
+	border-width: 7px;
+	border-style: double;
+	border-color: blue;
+	width: 300px;
+	height: 100px;
+}
+
+.borde {
+    margin-top: 25px;
+	border: 1px solid red;
+	width: 300px;
+	height: 100px;
+}
+.borde-dottern {
+    margin-top: 25px;
+	border: 1px dotted blue;
+	width: 300px;
+	height: 100px;
+}
+.borde-tire {
+    margin-top: 25px;
+	border: 1px dashed green;
+	width: 300px;
+	height: 100px;
+}
+.borde-double {
+    margin-top: 25px;
+	border: 5px double orange;
+	width: 300px;
+	height: 100px;
+}
+
+.randombord{
+    margin-top: 25px;
+    width: 300px;
+    height: 100px;
+    border-top: blue 5px solid;
+    border-left: orange 5px solid;
+    border-right: green 5px solid;
+    border-bottom: red 5px solid;
+}
+
+.randombordd{
+    margin-top: 25px;
+    width: 300px;
+    height: 100px;
+    border-top: blue 1px solid;
+    border-left: red 5px solid;
+    border-right: green 5px dotted;
+    border-bottom: blue 1px solid;
+}
+
+
+.radius {
+    margin-top: 25px;
+	width: 150px;
+	height: 150px;
+	border: 1px solid green;
+	border-radius: 10px;
+}
+.background-radius{
+    margin-top: 25px;
+	border-radius: 20px;
+	width: 300px;
+	height: 100px;
+	background-color: aquamarine;
+}
+.krug{
+    margin-top: 25px;
+    width: 200px;
+	height: 200px;
+	border-radius: 100px;
+	border: 1px solid green;
+}
+
+.krivo{
+    margin-top: 25px;
+    width: 250px;
+    height: 250px;
+    border: 1px solid green;
+    border-radius: 40px 50px 60px 70px;
+}
+
+.procent{
+    margin-top: 25px;
+    width: 250px;
+    height: 250px;
+    border: 1px solid green;
+    border-radius: 50%;
+}
+
+.info{
+    background-repeat: repeat-x ;
+    background-image: url(./iamges/bg.png);
+}
+
+ul{
+    list-style-type: square;
+}
+
+.circle{
+    list-style-type: circle;
+}
+
+.none{
+    list-style-type: none;
+}
+
+ol {
+	list-style-type: lower-alpha;
+}
+
+.upper{
+    list-style-type: upper-alpha;
+}
+
+.greek{
+    list-style-type: lower-greek;
+}

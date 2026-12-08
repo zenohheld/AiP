@@ -1,0 +1,389 @@
+.parent{
+    display: flex;
+    flex-direction: row;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.child {
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.parent1{
+    display: flex;
+    flex-direction: row-reverse;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.child1 {
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.parent2{
+    display: flex;
+    flex-direction: column;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.child2 {
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.parent3{
+    display: flex;
+    flex-direction: column-reverse;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.child3 {
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+
+.flex{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.test{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.flex1{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.test1{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.flex2{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.test2{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+
+.flex3{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.test3{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.flex4{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.test4{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+
+.exel{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    align-items: flex-end;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.info{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.exel1{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    align-items: flex-end;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.info1{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.exel2{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    align-items: flex-start;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.info2{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.exel3{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-start;
+    align-items: flex-end;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.info3{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+
+.exel4{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-end;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.info4{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.exel5{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.info5{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.exel6{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-end;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+
+}
+
+.info6{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+
+.practica{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: flex-end;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.lab{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.practica1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.lab1{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.practica2{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.lab2{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+
+.practica3{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.lab3{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+.practica4{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-end;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.lab4{
+    width: 120px;
+    height: 60px;
+    border: 1px solid green;
+}
+
+.magic{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.elem{
+    align-self: flex-end;
+}
+.pit{
+    width: 100px;
+    height: 60px;
+    border: 1px solid green;
+}
+
+.magic1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.elem1{
+    align-self: center;
+}
+.pit1{
+    width: 100px;
+    border: 1px solid green;
+}
+
+.magic2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid red;
+}
+
+.elem2{
+    align-self: center;
+}
+.pit2{
+    width: 100px;
+    height: 60px;
+    border: 1px solid green;
+}

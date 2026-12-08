@@ -1,0 +1,73 @@
+#wrapper {
+    width: 700px;
+    margin: 0 auto;
+}
+#wrapper h1 {
+    font: 30px "Times New Roman";
+    text-align: center;
+}
+h1 {
+    display: block;
+    font-size: 2em;
+    margin-block-start: 0.67em;
+    margin-block-end: 0.67em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+#wrapper div {
+    margin-bottom: 20px;
+    border: 1px solid #707070;
+    padding: 20px;
+}
+h2 {
+    display: block;
+    font-size: 1.5em;
+    margin-block-start: 0.83em;
+    margin-block-end: 0.83em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+#wrapper a {
+    color: blue;
+    text-decoration: none;
+}
+h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+#wrapper p {
+    margin: 10px 0;
+    text-align: justify;
+}
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+#wrapper p.more {
+    text-align: right;
+    padding-right: 20px;
+}
+#wrapper p {
+    margin: 10px 0;
+    text-align: justify;
+}
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+#wrapper a {
+    color: blue;
+    text-decoration: none;
+}

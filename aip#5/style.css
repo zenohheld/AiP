@@ -1,0 +1,234 @@
+#parent {
+	width: 400px;
+	border: 1px solid red;
+    border-style: dotted;
+    margin-bottom: 25px;
+}
+
+#child {
+	height: 300px;
+    width: 300px;
+	border: 1px solid green;
+	margin: 50px;
+}
+
+.box{
+    width: 400px;
+    border: 1px dashed blue;
+    margin-bottom: 25px;
+}
+.double {
+    margin: 25px;
+    border: 1px dashed green;
+}
+.triple{
+    height: 200px;
+    margin: 25px;
+    border: 1px solid red;
+}
+.random{
+    width: 200px;
+    border: 1px solid red;
+    margin-bottom: 25px;
+}
+.marginrand{
+    margin-top: 50px;
+    margin-right: 50px;
+    margin-bottom: 100px;
+    margin-left: 50px;
+    height: 100px;
+    border: 1px solid green;
+}
+.random1{
+    width: 200px;
+    border: 1px solid red;
+    margin-bottom: 25px;
+}
+.marginrand1{
+    margin-top: 50px;
+    margin-right: 25px;
+    margin-bottom: 50px;
+    margin-left: 25px;
+    height: 100px;
+    border: 1px solid green;
+}
+.random2{
+    width: 200px;
+    border: 1px solid red;
+    margin-bottom: 25px;
+}
+.marginrand2{
+    margin-top: 20px;
+    margin-right: 70px;
+    margin-bottom: 20px;
+    margin-left: 70px;
+    height: 100px;
+    border: 1px solid green;
+}
+.random3{
+    width: 200px;
+    border: 1px solid orange;
+    margin-bottom: 25px;
+}
+.marginrand3{
+    margin: 25px 50px 100px 10px;
+    height: 50px;
+    border: 1px dashed blue;
+}
+
+.random4{
+    width: 200px;
+    border: 1px solid orange;
+    margin-bottom: 25px;
+}
+.marginrand4{
+    margin: 100px 50px;
+    height: 50px;
+    border: 1px dashed blue;
+}
+
+.random5{
+    width: 200px;
+    border: 1px solid orange;
+    margin-bottom: 25px;
+}
+.marginrand5{
+    margin: 25px 50px;
+    height: 50px;
+    border: 1px dashed blue;
+}
+
+.random6{
+    width: 200px;
+    border: 1px solid orange;
+    margin-bottom: 25px;
+}
+.marginrand6{
+    margin: 100px 50px 30px;
+    height: 50px;
+    border: 1px dashed blue;
+}
+
+.random7{
+    width: 400px;
+    border: 1px solid orange;
+    margin-bottom: 25px;
+}
+.marginrand7{
+    margin: 30px 100px 50px;
+    height: 50px;
+    border: 1px dashed blue;
+}
+.text{
+    padding: 50px;
+    width: 200px;
+    border: 1px solid red;
+    text-align: justify;
+    margin-bottom: 25px;
+}
+.text1{
+    width: 500px;
+    padding: 20px;
+    margin-bottom: 30px;
+    border: 1px solid green;
+    text-align: justify;
+}
+.text2{
+    width: 300px;
+    padding: 10px;
+    margin-left: 50px;
+    border: 1px solid red;
+    text-align: justify;
+    margin-bottom: 25px;
+}
+
+.text3{
+    padding-top: 50px;
+    padding-right: 30px;
+    padding-bottom: 100px;
+    padding-left: 30px;
+    width: 200px;
+    border: 1px solid red;
+    text-align: justify;
+    margin-bottom: 25px;
+}
+.text4{
+    width: 300px;
+    border: 1px solid red;
+    text-align: justify;
+    padding: 10px 20px 30px 40px;
+    margin-bottom: 25px;
+}
+.text5{
+    width: 300px;
+    border: 1px solid red;
+    text-align: justify;
+    padding: 60px 30px;
+    margin-bottom: 25px;
+}
+.text6{
+    width: 300px;
+    border: 1px solid red;
+    text-align: justify;
+    padding: 10px 20px 40px;
+    margin-bottom: 25px;
+}
+
+p{
+    display: inline;
+    width: 100px;
+	height: 100px;
+	border: 1px solid red;
+}
+
+a{
+    display: block;
+	width: 100px;
+	height: 100px;
+	border: 1px solid red;
+	margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.elem{
+    width: 100px;
+	height: 100px;
+	margin-bottom: 20px;
+	border: 1px solid red;
+	display: inline-block;
+}
+
+.parents2{
+    border: 1px solid red;
+    margin-bottom: 25px;
+}
+.elem1{
+    height: 100px;
+    width: 100px;
+    border: 1px solid green;
+    margin: 10px auto;
+}
+.elem2{
+    height: 100px;
+    width: 200px;
+    border: 1px solid green;
+    margin: 10px auto;
+}
+
+.elem3{
+    height: 100px;
+    width: 300px;
+    border: 1px solid green;
+    margin: 10px auto;
+}
+
+.parents3{
+    padding: 10px 0;
+    border: 1px solid red   
+}
+.eleem1{
+    margin-left: auto;
+    height: 100px;
+    width: 200px;
+    border: 1px solid green;
+}

@@ -1,0 +1,156 @@
+.eee .bbb {
+  color: red;
+}
+
+.eee h2 {
+	color: red;
+}
+
+.eee h2.bbb {
+	color: green;
+}
+
+.eee h3.bbb {
+	color: red;
+}
+
+.eee p.bbb {
+	color: red;
+}
+
+.eee .bbb .kkk {
+	color: red;
+}
+
+
+p.hhh {
+	color: purple;
+}
+
+p .qqq {
+	color: aquamarine;
+}
+
+
+.www p.rrr{
+    color: blueviolet;
+}
+
+.www p .ttt{
+    color: chartreuse;
+}
+h2{
+    text-align: center;
+}
+
+.success {
+	color: green;
+}
+.error {
+	color: red;
+}
+.large {
+	font-size: 30px;
+}
+.small {
+	font-size: 20px;
+}
+
+.brown{
+    color: brown; 
+}
+
+.font-size{
+    font-size: 25px ;
+}
+
+.font-weight{
+    font-weight: 700;
+}
+
+#elem1{
+    color: red;
+}
+
+#elem2{
+    color: green;
+}
+
+#elem3{
+    color: blue;
+}
+
+#block{
+    font-size: 35px;
+}
+
+.text{
+    color: plum;
+}
+
+#elem h2{
+    color:chocolate;
+}
+
+#elem .text{
+    color: crimson;
+}
+
+
+#elem li.chat{
+    color: green;
+}
+
+#elem5 + li{
+    color:green
+}
+
+.elem4 + li{
+    color: red;
+}
+
+#elem7 ~ li{
+    color: purple;
+}
+
+main *{
+    color: aquamarine;
+}
+a{
+    color: blue;
+}
+a:link {
+	color: blue;
+}
+a:hover {
+    color: red;
+	text-decoration: underline;
+}
+a:visited {
+	color: green;
+}
+a:active {
+	color: black;
+}
+.qeen:nth-child(3){
+    color: green;
+}
+
+li:first-child{
+    color: chartreuse;
+}
+
+li:last-child{
+    color: chartreuse;
+}
+
+.qeen:nth-child(3){
+    color: green;
+}
+
+li:empty {
+	border: 1px solid blue;
+	list-style-type: circle;
+	color: blue;
+	width: 100px;
+}

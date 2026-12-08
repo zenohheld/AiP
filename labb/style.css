@@ -1,0 +1,91 @@
+h1 ,h2, h3{
+    text-align: center;
+    color: red;
+}
+
+h3{
+    font-size: 16px;
+}
+
+ul li i{
+    color: red;
+}
+
+p i{
+    color: green;
+}
+
+p b i{
+    color: red;
+}
+
+li > b{
+    color: red;
+}
+
+.odd{
+    color: red;
+}
+
+.eve{
+    color: green;
+}
+
+.eee{
+    color: red;
+}
+.xxx{
+    font-size: 30px;
+}
+
+.red{
+    color: red;
+}
+
+.green{
+    color: green;
+}
+
+.blue{
+    color: blue;
+}
+
+.redd{
+    color: red;
+}
+
+.greenn{
+    color: green;
+}
+
+.eee {
+	font-size: 20px;
+}
+.zzz {
+	font-size: 30px;
+}
+
+.eee, .zzz, .ggg{
+    line-height: 1.5;
+	font-family: Arial;
+    text-align: center;
+}
+
+.ggg {
+	font-size: 35px;
+}
+
+h2 .header{
+    font-size: 40px;
+}
+
+h3 .header{
+    font-size: 30px;
+}
+.header {
+	color: red;
+}
+
+.eee i{
+    color: red;
+}
